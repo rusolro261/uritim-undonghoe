@@ -1,0 +1,28 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>우리팀 운동회 · 진행자</title><link rel="stylesheet" href="/style.css"></head>
+<body class="host">
+<header><div class="logo">🎪 우리팀 운동회</div><div id="roomBadge">방 만드는 중…</div></header>
+<main>
+<section class="panel join">
+<h2>참가자 입장</h2>
+<img id="qr" alt="참가자 입장 QR 코드">
+<div class="code" id="code">----</div>
+<p id="joinUrl"></p>
+<button id="copyBtn">링크 복사</button>
+<div class="row"><button id="botBtn">리허설 봇 5명 추가</button><button id="clearBotBtn">봇 지우기</button></div>
+</section>
+<section class="panel main">
+<div class="teams">
+<div class="team coral"><span>🪸 코랄팀</span><strong id="coralScore">0</strong><small id="coralCount">0명</small></div>
+<div class="vs">VS</div>
+<div class="team mint"><span>🌿 민트팀</span><strong id="mintScore">0</strong><small id="mintCount">0명</small></div>
+</div>
+<div id="stage"><h1 id="stageTitle">종목을 골라 주세요</h1><p id="stageDesc">참가자가 QR을 찍고 들어오면 시작할 수 있어요.</p>
+<div id="countdown"></div><div id="drawStage"></div><div id="raceTrack"></div></div>
+<div class="controls"><button id="startBtn" class="primary" disabled>게임 시작</button><button id="endBtn">종료</button><button id="lobbyBtn">로비로</button></div>
+<h3>종목 선택</h3><div id="games" class="games"></div>
+</section>
+<aside class="panel rank"><h2>실시간 순위</h2><ol id="ranking"></ol><h3>참가자</h3><ul id="players"></ul></aside>
+</main>
+<script src="/socket.io/socket.io.js"></script><script src="/host.js"></script>
+</body></html>

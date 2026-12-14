@@ -1,0 +1,19 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>우리팀 운동회 · 참가자</title><link rel="stylesheet" href="/style.css"></head>
+<body class="play">
+<main class="phone">
+<div class="logo">🎪 우리팀 운동회</div>
+<section id="joinBox">
+<p>방 코드 <strong id="roomCode"></strong></p>
+<input id="name" placeholder="이름 또는 닉네임" maxlength="12" autocomplete="off">
+<button id="joinBtn" class="primary big">입장하기</button><p id="err"></p>
+</section>
+<section id="gameBox" hidden>
+<div id="me"></div><h1 id="title">대기 중</h1><p id="desc">진행자가 종목을 고르면 시작돼요.</p>
+<div id="timer"></div><div id="pad"></div><div id="myScore">0점</div>
+<div class="teams mini"><div class="team coral">코랄 <strong id="coralScore">0</strong></div><div class="team mint">민트 <strong id="mintScore">0</strong></div></div>
+<ol id="ranking"></ol>
+</section>
+</main>
+<script src="/socket.io/socket.io.js"></script><script src="/play.js"></script>
+</body></html>

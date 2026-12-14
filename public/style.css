@@ -1,0 +1,23 @@
+*{box-sizing:border-box}body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;background:#fff7e8;color:#263238}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 22px;background:#263238;color:#fff}
+.logo{font-size:26px;font-weight:900}.host main{display:grid;grid-template-columns:300px 1fr 300px;gap:16px;padding:16px}
+.panel{background:#fff;border:3px solid #263238;border-radius:20px;padding:18px;box-shadow:6px 6px 0 #ffd166}
+#qr{width:100%;max-width:260px;display:block;margin:auto}.code{font-size:54px;font-weight:900;letter-spacing:8px;text-align:center}
+button{font:inherit;font-weight:800;border:2px solid #263238;background:#fff;border-radius:12px;padding:10px 14px;cursor:pointer}
+button.primary{background:#ff6b6b;color:#fff}button:disabled{opacity:.4}.row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.teams{display:flex;align-items:stretch;gap:12px}.team{flex:1;border-radius:16px;padding:14px;text-align:center;font-weight:900}
+.team.coral{background:#ffe0d6}.team.mint{background:#d8f3dc}.team strong{display:block;font-size:44px}.vs{align-self:center;font-weight:900}
+#stage{text-align:center;min-height:260px;padding:20px}#stageTitle{font-size:42px;margin:10px}#countdown{font-size:90px;font-weight:900;color:#ff6b6b}
+.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.games button.selected{background:#ffd166}
+.controls{display:flex;gap:10px;justify-content:center}.controls button{font-size:20px;padding:14px 24px}
+#ranking li,#players li{margin:8px 0;font-size:18px}.ball{width:110px;height:110px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#ffd166 45%,#ff6b6b);margin:20px auto;display:grid;place-items:center;font-size:42px;font-weight:900;animation:bounce .7s infinite alternate}
+@keyframes bounce{from{transform:translateY(0)}to{transform:translateY(-28px)}}
+.runner{display:flex;align-items:center;gap:10px;margin:8px 0}.track{flex:1;height:22px;background:#eee;border-radius:99px;overflow:hidden}.bar{height:100%;background:#ff6b6b}.bar.mint{background:#2ec4b6}
+.phone{max-width:520px;margin:auto;padding:24px;text-align:center}.phone .logo{margin:20px 0}
+input{width:100%;font-size:22px;padding:16px;border:3px solid #263238;border-radius:14px;margin:16px 0;text-align:center}
+.big{width:100%;font-size:24px;padding:18px}#me{font-weight:900;font-size:20px}#timer{font-size:54px;font-weight:900;min-height:70px}
+#pad{min-height:300px;display:grid;place-items:center;gap:12px}.padbtn{width:100%;min-height:220px;font-size:40px;border-radius:24px;background:#ffd166;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.padbtn:active{transform:scale(.97)}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+.molegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%}.hole{height:100px;font-size:44px;border-radius:18px;background:#e9c46a}
+#myScore{font-size:34px;font-weight:900;margin:14px}.mini{margin:14px 0}.mini .team strong{display:inline;font-size:24px}
+@media(max-width:1000px){.host main{grid-template-columns:1fr}}
