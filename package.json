@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.19.2","qrcode":"^1.5.4","socket.io":"^4.8.1"},"description":"우리팀 운동회 - 단체 행사 실시간 팀 게임","engines":{"node":">=18"},"main":"server.js","name":"uritim-undonghoe","scripts":{"start":"node server.js"},"version":"1.0.0"}
